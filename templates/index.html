@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slick Modern Website</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>My Modern Site</h1>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Welcome to your custom website!</h2>
+        <p>This is a strictly HTML, Python, and JavaScript powered site.</p>
+
+        <section id="posts-section">
+            <h3>Latest Posts</h3>
+            <div id="posts-container" class="grid-container">
+                <!-- Posts will be loaded here by JavaScript -->
+            </div>
+        </section>
+
+        <section id="plugin-options-section">
+            <h3>WordPress Plugin Options (Simulated)</h3>
+            <div id="plugins-container" class="grid-container">
+                <!-- Plugin options will be loaded here by JavaScript -->
+            </div>
+            <button id="generate-page-button">Generate Page with Selected Plugins</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 My Modern Site</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
